@@ -17,7 +17,7 @@ We also thank Associazione Italiana Sclerosi Multipla, the University of Genoa a
 ![Wondertech_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/wondertech_logo.png)
 
 # AIMS OF THE PROJECT
-Our game can help people for their arms mobility, coordination eye-hand and interactive comunication. Olso this game is so funny.
+Our game can help people for their arms mobility, coordination eye-hand and interactive comunication. Also this game is so funny.
 
 # THE TEAM
 Every members of the team have a role, but during this experience sometimes we changed our role. 
