@@ -27,12 +27,14 @@ Name | Role
 -- | --
 Cerutti Cristian | Developer
 Dutto Alessandro | Grafic Designer
-Martini Paolo | fx/sound Manager
+Martini Paolo | fx/Sound Manager
 Mellano Matteo | Developer
 Rostagno Leonardo | Grafic/Level Designer
 
 # TECHNOLOGIES
-A friendly description of the used technologies.
+We use Blender for drawing our objects and Unity 2018.4.1 like development environment and OpenPose like technology for detect movements.
+
+![Openpose_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/openpose_1.png)
 
 # THE DEVELOPMENT OF THE PROJECT
 Describe each phase of the development.
