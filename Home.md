@@ -10,8 +10,11 @@ In this experience we have found a new level of understanding between us.
 In fact everyday we have improved as a team, collaboration, comunication, helps and relations.
 
 A big thank to IIT (Istituto Italiano di Tecnologia) from Genoa for the collaboration, the help and the training we recived.
+We also thank Associazione Italiana Sclerosi Multipla, the University of Genoa and Wondertech for their collaboration. 
 
 ![IIT_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/iit_logo.png)
+![AISM_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/AISM_logo.jpg)
+![Wondertech_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/wondertech_logo.png)
 
 # AIMS OF THE PROJECT
 Describe objectives and possible applications.
