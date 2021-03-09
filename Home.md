@@ -43,10 +43,19 @@ The first idea was created a game similar to Ninja Fruits.
 In this game some fruits are “throw” in the air and the player has to cut these with his finger.
 Our idea was implements this game with human hand.
 
+![Cut_imm](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/slide1.png)
+
 The firts step was decided what tecnology use and the suddivision of the role. Unamosly we decided to use Blender for the graphics and Unity like development environment and we split as written in the table above.
 
 Dutto and Rostagno started to created the fruits and the bomb, Cerutti and Mellano created some test exercizes and Martini created a collection of sounds.
 
+Some days later we created the fruits and the game menù, the sounds and and some game mechanics.
+
+![menù_imm_1](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/men%C3%B9_1.png)
+
+At the end of the first week we implemented the fruits with the slices and the game mechanics are fixed and implements, we corrected some bugs and we have a first game demo.
+
+![frutta_imm_1](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/frutta.png)
 
 # WHAT HAVE WE LEARNED?
 Describe new skills and abilities.
