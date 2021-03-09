@@ -20,8 +20,8 @@ We also thank Associazione Italiana Sclerosi Multipla, the University of Genoa a
 Describe objectives and possible applications.
 
 # THE TEAM
-Every member of the team have a role, but during this experience sometimes we changed our role. 
-At the beginning our role were there:
+Every members of the team have a role, but during this experience sometimes we changed our role. 
+At the beginning our role were :
 
 Name | Role 
 -- | --
@@ -30,6 +30,8 @@ Dutto Alessandro | Grafic Designer
 Martini Paolo | fx/Sound Manager
 Mellano Matteo | Developer
 Rostagno Leonardo | Grafic/Level Designer
+
+At the end of this 2 weeks all members of the team has the basic skills of all the tecnology we used.
 
 # TECHNOLOGIES
 We use Blender for drawing our objects and Unity 2018.4.1 like development environment and OpenPose like technology for detect movements.
