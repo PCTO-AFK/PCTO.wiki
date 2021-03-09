@@ -20,7 +20,16 @@ We also thank Associazione Italiana Sclerosi Multipla, the University of Genoa a
 Describe objectives and possible applications.
 
 # THE TEAM
-Team and roles description.
+Every member of the team have a role, but during this experience sometimes we changed our role. 
+At the beginning our role were there:
+
+Name | Role 
+-- | --
+Cerutti Cristian | Developer
+Dutto Alessandro | Grafic Designer
+Martini Paolo | fx/sound Manager
+Mellano Matteo | Developer
+Rostagno Leonardo | Grafic/Level Designer
 
 # TECHNOLOGIES
 A friendly description of the used technologies.
