@@ -1,4 +1,6 @@
-![AFK logo](https://github.com/PCTO-AFK/PCTO/blob/main/Blender/Scritta/scritta.png)
+
+***
+![AFK logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/AFK.PNG)
 
 # THE PROJECT
 Hello everyone and Welcome in this Wiki.
@@ -6,6 +8,10 @@ We are 5 guys and in this 2 weeks of PCTO we decided to create a game implements
 
 In this experience we have found a new level of understanding between us. 
 In fact everyday we have improved as a team, collaboration, comunication, helps and relations.
+
+A big thank to IIT (Istituto Italiano di Tecnologia) from Genoa for the collaboration, the help and the training we recived.
+
+![IIT_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/iit_logo.png)
 
 # AIMS OF THE PROJECT
 Describe objectives and possible applications.
