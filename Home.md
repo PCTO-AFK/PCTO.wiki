@@ -51,11 +51,12 @@ Dutto and Rostagno started to created the fruits and the bomb, Cerutti and Mella
 
 Some days later we created the fruits and the game menù, the sounds and and some game mechanics.
 
-![menù_imm_1](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/men%C3%B9_1.png)
+![menù_imm_1](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/men%C3%B9_2.png)
 
 At the end of the first week we implemented the fruits with the slices and the game mechanics are fixed and implements, we corrected some bugs and we have a first game demo.
 
 ![frutta_imm_1](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/frutta.png)
+![gioco_imm_1](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/gioco_1.png)
 
 # WHAT HAVE WE LEARNED?
 Describe new skills and abilities.
