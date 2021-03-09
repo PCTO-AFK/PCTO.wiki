@@ -1,3 +1,5 @@
+![AFK logo](https://github.com/PCTO-AFK/PCTO/blob/main/Blender/Scritta/scritta.png)
+
 Welcome to the PCTO wiki!
 
 # THE PROJECT
