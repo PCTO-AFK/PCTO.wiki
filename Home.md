@@ -1,11 +1,8 @@
 ![AFK logo](https://github.com/PCTO-AFK/PCTO/blob/main/Blender/Scritta/scritta.png)
 
-Welcome to the PCTO wiki!
-
 # THE PROJECT
-General presentation of the project.
-Describe internship experience and IIT collaboration.
-Detailed description with pictures, diagrams etc...
+Hello everyone and Welcome in this Wiki.
+We are 5 guys and in this 2 weeks of PCTO we decided to create a game implements trajectories drawing.
 
 # AIMS OF THE PROJECT
 Describe objectives and possible applications.
