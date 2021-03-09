@@ -34,10 +34,19 @@ Rostagno Leonardo | Grafic/Level Designer
 # TECHNOLOGIES
 We use Blender for drawing our objects and Unity 2018.4.1 like development environment and OpenPose like technology for detect movements.
 
+![Blender_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/blender_logo.png)
+![Unity_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/unity_logo.jpg)
 ![Openpose_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/openpose_1.png)
 
 # THE DEVELOPMENT OF THE PROJECT
-Describe each phase of the development.
+The first idea was created a game similar to Ninja Fruits.
+In this game some fruits are “throw” in the air and the player has to cut these with his finger.
+Our idea was implements this game with human hand.
+
+The firts step was decided what tecnology use and the suddivision of the role. Unamosly we decided to use Blender for the graphics and Unity like development environment and we split as written in the table above.
+
+Dutto and Rostagno starts to create the fruits and the bomb, Cerutti and Mellano created some test exercizes and Martini created a collection of sounds.
+
 
 # WHAT HAVE WE LEARNED?
 Describe new skills and abilities.
