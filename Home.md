@@ -17,7 +17,7 @@ We also thank Associazione Italiana Sclerosi Multipla, the University of Genoa a
 ![Wondertech_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/wondertech_logo.png)
 
 # AIMS OF THE PROJECT
-Describe objectives and possible applications.
+Our game can help people for their arms mobility, coordination eye-hand and interactive comunication. Olso this game is so funny.
 
 # THE TEAM
 Every members of the team have a role, but during this experience sometimes we changed our role. 
@@ -30,8 +30,6 @@ Dutto Alessandro | Grafic Designer
 Martini Paolo | fx/Sound Manager
 Mellano Matteo | Developer
 Rostagno Leonardo | Grafic/Level Designer
-
-At the end of this 2 weeks all members of the team has the basic skills of all the tecnology we used.
 
 # TECHNOLOGIES
 We use Blender for drawing our objects and Unity 2018.4.1 like development environment and OpenPose like technology for detect movements.
