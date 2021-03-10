@@ -19,4 +19,4 @@ At the end of the first week we implemented the fruits with the slices and the g
 ![frutta_imm_1](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/frutta.png)
 ![gioco_imm_1](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/gioco_1.png)
 
-If you wont to try our game you can [CLICK HERE](https://github.com/PCTO-AFK/PCTO/blob/main/Game%20Version.txt)
+If you wont to try our game you can [CLICK HERE](www.google.com), da mettere il link finale!!!!!!!
