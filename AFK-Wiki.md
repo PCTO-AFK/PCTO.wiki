@@ -27,11 +27,6 @@ Our game can help people for their arms mobility, coordination eye-hand and inte
 4. [WHAT HAVE WE LEARNED?](#WHAT-HAVE-WE-LEARNED?)
 5. [FAQ](#FAQ)
 
-
-
-
-
-
 ## THE DEVELOPMENT OF THE PROJECT
 The first idea was created a game similar to Ninja Fruits.
 In this game some fruits are “throw” in the air and the player has to cut these with his finger.
