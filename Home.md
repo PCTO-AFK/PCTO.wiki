@@ -4,7 +4,7 @@
     <img src="https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/AFK.PNG" width="300">
 </div>
 
-# THE PROJECT
+## THE PROJECT
 Hello everyone and Welcome in this Wiki.
 We are 5 guys and in this 2 weeks of PCTO we decided to create a game implements trajectories drawing.
 
@@ -18,10 +18,9 @@ We also thank Associazione Italiana Sclerosi Multipla, the University of Genoa a
 ![AISM_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/AISM_logo.jpg)
 ![Wondertech_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/wondertech_logo.png)
 
-# AIMS OF THE PROJECT
-Our game can help people for their arms mobility, coordination eye-hand and interactive comunication, also this game is so funny.
+## Our game can help people for their arms mobility, coordination eye-hand and interactive comunication, also this game is so funny.
 
-# THE TEAM
+## THE TEAM
 Every members of the team have a role, but during this experience sometimes we changed our role. 
 At the beginning our role were :
 
@@ -33,14 +32,14 @@ Martini Paolo | fx/Sound Manager
 Mellano Matteo | Developer
 Rostagno Leonardo | Grafic/Level Designer
 
-# TECHNOLOGIES
+## TECHNOLOGIES
 We use Blender for drawing our objects and Unity 2018.4.1 like development environment and OpenPose like technology for detect movements.
 
 ![Blender_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/blender_logo.png)
 ![Unity_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/unity_logo.jpg)
 ![Openpose_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/openpose_1.png)
 
-# THE DEVELOPMENT OF THE PROJECT
+## THE DEVELOPMENT OF THE PROJECT
 The first idea was created a game similar to Ninja Fruits.
 In this game some fruits are “throw” in the air and the player has to cut these with his finger.
 Our idea was implements this game with human hand.
@@ -60,8 +59,8 @@ At the end of the first week we implemented the fruits with the slices and the g
 ![frutta_imm_1](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/frutta.png)
 ![gioco_imm_1](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/gioco_1.png)
 
-# WHAT HAVE WE LEARNED?
+## WHAT HAVE WE LEARNED?
 Describe new skills and abilities.
 
-# FAQ
+## FAQ
 ....
