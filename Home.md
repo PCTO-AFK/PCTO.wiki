@@ -18,9 +18,6 @@ We also thank Associazione Italiana Sclerosi Multipla, the University of Genoa a
 ![AISM_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/AISM_logo.jpg)
 ![Wondertech_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/wondertech_logo.png)
 
-Our game can help people for their arms mobility, coordination eye-hand and interactive comunication, also this game is so funny.
-
-
 ## Contents
 1. [THE TEAM](#THE-TEAM)
 2. [TECHNOLOGIES](#TECHNOLOGIES)
