@@ -6,7 +6,7 @@ At the beginning our role were :
 Name | Role 
 -- | --
 Cerutti Cristian | Developer
-Dutto Alessandro | Graphic designer, animator & Sound Designer
+Dutto Alessandro | Graphic designer, animator
 Martini Paolo | Fx/Sound designer & Developer
 Mellano Matteo | Developer
 Rostagno Leonardo | Grafic Designer
