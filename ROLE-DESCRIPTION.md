@@ -12,8 +12,8 @@ In this page we describe every role.
 > Developers started to create the game "Time To Slice" and they did a lot of research to conclude the demo.
 
 ### Fx/Sound Designer
-> The Fx/Sound Designers extracted sound effects from tracks without copyright and they created the soundtrack 
+> The Fx/Sound Designers extracted sound effects from tracks without copyright and they created the soundtrack.
 
 ### Graphic Designer and Animator:
 > The Graphic Designers and Animators created the graphical components thanks to blender , in particular they created the fruits, the AFK logo, the "Time To Slice" logo and the graphic objects.
-> They looked at the tutorials of: [Blender Guru](https://www.youtube.com/user/AndrewPPrice)
+> They looked at the tutorials of: [Blender Guru](https://www.youtube.com/user/AndrewPPrice).
