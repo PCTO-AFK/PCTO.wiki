@@ -28,19 +28,7 @@ Our game can help people for their arms mobility, coordination eye-hand and inte
 5. [FAQ](#FAQ)
 
 
-## THE TEAM
-Every members of the team have a role, but during this experience sometimes we changed our role. 
-At the beginning our role were :
 
-Name | Role 
--- | --
-Cerutti Cristian | Developer
-Dutto Alessandro | Grafic Designer
-Martini Paolo | fx/Sound Manager
-Mellano Matteo | Developer
-Rostagno Leonardo | Grafic/Level Designer
-
-For the description of the role click here --> [Role Description](https://github.com/PCTO-AFK/PCTO/wiki/Role-Description)
 
 ## TECHNOLOGIES
 We use Blender for drawing our objects and Unity 2018.4.1 like development environment and OpenPose like technology for detect movements.
