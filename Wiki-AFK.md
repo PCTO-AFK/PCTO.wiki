@@ -1,10 +1,8 @@
-
-***
 <div align="center">
     <img src="https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/AFK.PNG" width="300">
 </div>
 
-#
+***
 Hello everyone and Welcome in this Wiki.
 We are 5 guys and in this 2 weeks of PCTO we decided to create a game implements trajectories drawing.
 
