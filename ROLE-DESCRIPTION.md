@@ -15,4 +15,5 @@ In this page we describe every role.
 > The Fx/Sound Designers extracted sound effects from tracks without copyright and they created the soundtrack 
 
 ### Graphic Designer and Animator:
-> They 
+> The Graphic Designers and Animators created the graphical components thanks to blender , in particular they created the fruit, the AFK logo, the "Time To Slice" logo and the graphic objects.
+[Blender Guru](https://www.youtube.com/user/AndrewPPrice)
