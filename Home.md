@@ -23,4 +23,4 @@ We also thank Associazione Italiana Sclerosi Multipla, the University of Genoa a
 2. [TECHNOLOGIES](https://github.com/PCTO-AFK/PCTO/wiki/TECHNOLOGIES)
 3. [THE DEVELOPMENT OF THE PROJECT](https://github.com/PCTO-AFK/PCTO/wiki/THE-DEVELOPMENT-OF-THE-PROJECT)
 4. [WHAT HAVE WE LEARNED?](https://github.com/PCTO-AFK/PCTO/wiki/WHAT-HAVE-WE-LEARNED%3F)
-5. [FAQ](#FAQ)
+5. [FAQ](https://github.com/PCTO-AFK/PCTO/wiki/FAQ)
