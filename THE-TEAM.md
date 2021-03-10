@@ -7,7 +7,7 @@ Name | Role
 -- | --
 Cerutti Cristian | Developer
 Dutto Alessandro | Graphic designer, animator & Sound Designer
-Martini Paolo | Fx/Sound Manager & Developer
+Martini Paolo | Fx/Sound designer & Developer
 Mellano Matteo | Developer
 Rostagno Leonardo | Grafic Designer
 
