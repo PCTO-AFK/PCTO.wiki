@@ -12,4 +12,4 @@ Martini Paolo | fx/Sound Manager
 Mellano Matteo | Developer
 Rostagno Leonardo | Grafic/Level Designer
 
-For the description of the role click here --> [Role Description](https://github.com/PCTO-AFK/PCTO/wiki/Role-Description)
+For the description of the role click [here](https://github.com/PCTO-AFK/PCTO/wiki/Role-Description) --> 
