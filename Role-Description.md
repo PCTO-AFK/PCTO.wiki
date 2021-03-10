@@ -2,3 +2,6 @@
 
 This page has linked by AFK Wiki.
 
+In this page we describe every role.
+
+Developer
