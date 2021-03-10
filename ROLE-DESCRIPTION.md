@@ -12,4 +12,4 @@ In this page we describe every role.
 > Developers started to create the game "Time To Slice" and they did a lot of research to conclude the demo.
 
 ### FX/Sound Designer
-> The FX/Sound Designers extracted sound effects and tracks without copyright and they created the soundtrack 
+> The FX/Sound Designers extracted sound effects from tracks without copyright and they created the soundtrack 
