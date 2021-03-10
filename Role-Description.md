@@ -1,5 +1,5 @@
 [<-- BACK](https://github.com/PCTO-AFK/PCTO/wiki/THE-TEAM)
 
-This page has linked by AFK Wiki. In this page we describe every role.
+In this page we describe every role.
 
 Developer --> 
