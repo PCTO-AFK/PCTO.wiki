@@ -1,6 +1,5 @@
 [<-- Back to Home](https://github.com/PCTO-AFK/PCTO/wiki)
 
-## THE TEAM
 Every members of the team have a role, but during this experience sometimes we changed our role. 
 At the beginning our role were :
 
