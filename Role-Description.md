@@ -6,6 +6,4 @@ In this page we describe every role.
  ### Developer:
 Thanks to unity the developers created this game. 
 
-Link on Youtube --> [Brackeys](https://www.youtube.com/user/Brackeys)
-
-Link on Youtube --> [Imphenzia](https://www.youtube.com/channel/UCzfWju7SFoWLCyV_gDVCrGA)
+the developers followed the tutorials by [Brackeys](https://www.youtube.com/user/Brackeys) an by [Imphenzia](https://www.youtube.com/channel/UCzfWju7SFoWLCyV_gDVCrGA)
