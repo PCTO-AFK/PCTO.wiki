@@ -6,9 +6,9 @@ At the beginning our role were :
 Name | Role 
 -- | --
 Cerutti Cristian | Developer
-Dutto Alessandro | Grafic/Sound Designer
-Martini Paolo | fx&Sound Manager/Developer
+Dutto Alessandro | Graphic designer, animator & Sound Designer
+Martini Paolo | Fx/Sound Manager & Developer
 Mellano Matteo | Developer
-Rostagno Leonardo | Grafic/Level Designer
+Rostagno Leonardo | Grafic Designer
 
 For the description of the role [CLICK HERE](https://github.com/PCTO-AFK/PCTO/wiki/Role-Description)
