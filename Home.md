@@ -20,7 +20,7 @@ We also thank Associazione Italiana Sclerosi Multipla, the University of Genoa a
 
 ## Contents
 1. [THE TEAM](https://github.com/PCTO-AFK/PCTO/wiki/THE-TEAM)
-2. [TECHNOLOGIES](#TECHNOLOGIES)
+2. [TECHNOLOGIES](https://github.com/PCTO-AFK/PCTO/wiki/TECHNOLOGIES)
 3. [THE DEVELOPMENT OF THE PROJECT](#THE-DEVELOPMENT-OF-THE-PROJECT)
 4. [WHAT HAVE WE LEARNED?](#WHAT-HAVE-WE-LEARNED?)
 5. [FAQ](#FAQ)
