@@ -16,4 +16,4 @@ In this page we describe every role.
 
 ### Graphic Designer and Animator:
 > The Graphic Designers and Animators created the graphical components thanks to blender , in particular they created the fruit, the AFK logo, the "Time To Slice" logo and the graphic objects.
-[Blender Guru](https://www.youtube.com/user/AndrewPPrice)
+> They looked at the tutorials of: [Blender Guru](https://www.youtube.com/user/AndrewPPrice)
