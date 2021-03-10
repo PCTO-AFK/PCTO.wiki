@@ -6,7 +6,7 @@ Welcome to the PCTO wiki!
 
 ***
 Hello everyone and Welcome in this Wiki.
-We are 5 guys and in this 2 weeks of PCTO we decided to create a game implements trajectories drawing.
+We are the "AFK", 5 students who in two weeks of PCTO decided to create a game implements trajectories drawing, the name of this game is: TIME TO SLICE.
 
 In this experience we have found a new level of understanding between us. 
 In fact everyday we have improved as a team, collaboration, comunication, helps and relations.
