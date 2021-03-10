@@ -4,7 +4,6 @@ In this page we describe every role.
 
  ###  Level Designer and Game Designer:
 > All members of the group have agreed to decide the structure of the game and the progression in it.
-
 > The developers defined the mechanics and mathematical rules that govern the game.
 
  ### Developer:
