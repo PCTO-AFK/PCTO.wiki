@@ -19,7 +19,7 @@ We also thank Associazione Italiana Sclerosi Multipla, the University of Genoa a
 ![Wondertech_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/wondertech_logo.png)
 
 ## Contents
-1. [THE TEAM](#THE-TEAM)
+1. [THE TEAM](https://github.com/PCTO-AFK/PCTO/wiki/THE-TEAM)
 2. [TECHNOLOGIES](#TECHNOLOGIES)
 3. [THE DEVELOPMENT OF THE PROJECT](#THE-DEVELOPMENT-OF-THE-PROJECT)
 4. [WHAT HAVE WE LEARNED?](#WHAT-HAVE-WE-LEARNED?)
