@@ -1,5 +1,8 @@
 
 ***
+<div align="center">
+    <img src=".github/Logo_main_black.png" width="300">
+</div>
 ![AFK logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/AFK.PNG)
 
 # THE PROJECT
