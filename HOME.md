@@ -5,7 +5,7 @@ Welcome to the PCTO wiki!
 </div>
 
 <div align="center">
-    <img src="https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/nome_game_logo.png" width="300">
+    <img src="https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/nome_game_logo_2.png" width="300">
 </div>
 
 ***
