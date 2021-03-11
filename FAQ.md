@@ -10,3 +10,6 @@ FAQ.
 
 ### What happens if i hit a bomb?
 * When you hit a bomb, you lose all lives and the game is over.
+
+### How to play TIME TO SLICE?
+* To play this game you just need to move your dominant hand to try to hit the fruit.
