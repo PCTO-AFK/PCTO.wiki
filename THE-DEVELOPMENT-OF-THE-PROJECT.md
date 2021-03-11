@@ -40,7 +40,7 @@ At the beginning of the second week the developers decided to use Openpose to de
 </div>
 
 After much research the Martini and Mellano managed to find a solution: thanks to a socket Unity and Openpose communicate.
-Finally, with some proportions we were able to transform the coordinates obtained by the webcam into the coordinates of the screen.
+Finally, with some proportions we were able to transform the coordinates obtained by the webcam into the screen's coordinates.
 
 <div>
     <img src="https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/Mella_spisso.gif" width="500">
