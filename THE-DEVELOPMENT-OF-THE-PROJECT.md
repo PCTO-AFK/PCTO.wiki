@@ -4,7 +4,7 @@ The first idea was created a game similar to Ninja Fruits.
 In this game some fruits are “throw” in the air and the player has to cut these with his finger.
 Our idea was implements this game with human hand.
 
-<div align="center">
+<div>
     <img src="https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/slide1.png" width="300">
 </div>
 
@@ -17,11 +17,11 @@ Dutto and Rostagno started to created the fruits and the bomb, Cerutti and Mella
 
 Some days later we created the fruits and the game menù, the sounds and and some game mechanics.
 
-<div align="center">
+<div>
     <img src="https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/men%C3%B9_2.png" width="300">
 </div>
 
-<div align="center">
+<div>
     <img src="https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/frutta.png" width="300">
 </div>
 
@@ -30,5 +30,9 @@ At the end of the first week we implemented the fruits with the slices and the g
 > ![ezgif.com-gif-maker](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/ezgif.com-gif-maker.gif)
 
 ***
+<div>
+    <img src="https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/gif_bartun.gif" width="500">
+</div>
+
 
 If you wont to try our game you can [CLICK HERE](https://www.google.com), da mettere il link finale!!!!!!!
