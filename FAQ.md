@@ -2,6 +2,9 @@
 
 FAQ.
 
+### What do I need to download in order to play?
+* 
+
 ### What is the objective of the game?
 * In TIME TO SLICE, the only objective you have is to cut as much fruit as possible without dropping it and avoid hitting the bombs.
 
