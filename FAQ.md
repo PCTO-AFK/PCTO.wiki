@@ -13,3 +13,6 @@ FAQ.
 
 ### How to play TIME TO SLICE?
 * To play this game you just need to move your dominant hand to try to hit the fruit.
+
+### Can you increase the size of the "blade"?
+* At the moment the demo doesn't support a different dimension of the "blade", but in the future we are sure to be able to implement the possibility to modify the dimension of the "blade".
