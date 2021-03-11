@@ -34,12 +34,15 @@ At the end of the first week we implemented the fruits with the slices and the g
 ***
 
 At the beginning of the second week the developers decided to use Openpose to detect the movement of the hands but we ran into a first problem, how Unity communicates with Openpose?
-After much research the Martini and Mellano managed to find a solution: thanks to a socket Unity and Openpose communicate.
-Finally, with some proportions we were able to transform the coordinates obtained by the webcam into the coordinates of the screen
 
 <div>
     <img src="https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/gif_bartun.gif" width="500">
 </div>
+
+After much research the Martini and Mellano managed to find a solution: thanks to a socket Unity and Openpose communicate.
+Finally, with some proportions we were able to transform the coordinates obtained by the webcam into the coordinates of the screen
+
+
 
 
 If you wont to try our game you can [CLICK HERE](https://www.google.com), da mettere il link finale!!!!!!!
