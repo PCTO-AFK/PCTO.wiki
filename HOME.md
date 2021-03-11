@@ -4,6 +4,10 @@ Welcome to the PCTO wiki!
     <img src="https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/AFK.PNG" width="300">
 </div>
 
+<div align="center">
+    <img src="https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/nome_game_logo.png" width="300">
+</div>
+
 ***
 Hello everyone and Welcome in this Wiki.
 We are the "AFK", 5 students who in two weeks of PCTO decided to create a game implements trajectories drawing, the name of this game is: TIME TO SLICE.
