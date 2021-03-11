@@ -17,7 +17,6 @@ Some days later we created the fruits and the game menù, the sounds and and som
 At the end of the first week we implemented the fruits with the slices and the game mechanics are fixed and implements, we corrected some bugs and we have a first game demo.
 
 ![frutta_imm_1](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/frutta.png)
-![gioco_imm_1](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/gioco_1.png)
 ![ezgif.com-gif-maker](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/ezgif.com-gif-maker.gif)
 
 If you wont to try our game you can [CLICK HERE](https://www.google.com), da mettere il link finale!!!!!!!
