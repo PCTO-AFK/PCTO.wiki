@@ -11,7 +11,7 @@ Our idea was implements this game with human hand.
 
 ***
 
-The firts step was decided what tecnology use and the suddivision of the role. We decided to use Blender for the graphics and Unity like development environment and we split as written in the table above.
+The firts step was decided what tecnology use and the suddivision of the role. We decided to use Blender for the graphics and Unity like game engine and we split as written in the table above.
 
 Dutto and Rostagno started to created the fruits and the bomb, Cerutti and Mellano created some test exercizes and Martini created a collection of sounds.
 
