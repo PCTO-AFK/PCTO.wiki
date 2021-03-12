@@ -1,7 +1,7 @@
 [<-- Back to Home](https://github.com/PCTO-AFK/PCTO/wiki)
 
 During this experience we learned to work in a team and to use several new programs. We had to adapt to the instructions given to us and to divide the tasks within the group. 
-We also learned the basic skills of teamwork how to divide things to do, even based on your skills, collaboration and other weightsThis project has served to give us an idea of ​​what the world of work will be like and to respect the customer's deliveries and requests.
+We also learned the basic skills of teamwork how to divide things to do, even based on your skills, collaboration and other weights .This project has served to give us an idea of ​​what the world of work will be like and to respect the customer's deliveries and requests.
 
 
 
