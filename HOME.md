@@ -17,8 +17,8 @@ TIME TO SLICE is a game where the purpose is to cut the fruits with your hands b
 In this experience we have found a new level of understanding between us. 
 In fact everyday we have improved as a team, collaboration, comunication, helps and relations.
 
-A big thank to IIT (Istituto Italiano di Tecnologia) from Genoa for the collaboration, the help and the training we recived.
-We also thank Associazione Italiana Sclerosi Multipla, the University of Genoa and Wondertech for their collaboration. 
+A big thank to IIT (Istituto Italiano di Tecnologia) from Genova for the collaboration, the help and the training we recived.
+We also thank Associazione Italiana Sclerosi Multipla, the University of Genova and Wondertech for their collaboration. 
 
 ![IIT_logo](https://github.com/PCTO-AFK/PCTO/blob/main/immagini%20wiki/iit_logo.png)
 
