@@ -12,7 +12,7 @@ Welcome to the PCTO wiki!
 Hello everyone and Welcome in this Wiki.
 We are the "AFK", 5 students who in two weeks of PCTO decided to create a game implements trajectories drawing, the name of this game is: TIME TO SLICE.
 
-TIME TO SLICE is a game where you have to cut the fruit that is thrown into the air with a hand movement. This game has been realized thanks to Unity (for programming), Blender (for the creation of graphic objects) and Openpose (for the detection of movements).
+TIME TO SLICE is a game where the purpose is to cut the fruits with your hands before they fall. This game has been realized thanks to Unity (for programming), Blender (for the creation of graphic objects) and Openpose (for the detection of movements).
 
 In this experience we have found a new level of understanding between us. 
 In fact everyday we have improved as a team, collaboration, comunication, helps and relations.
