@@ -1,7 +1,7 @@
 
 [<-- Back to Home](https://github.com/PCTO-AFK/PCTO/wiki)
 
-We use Blender for drawing our objects, Unity 2018.4.0 like development environment and OpenPose like technology for detect movements.
+We use Blender for drawing our objects, Unity 2018.4.0 as development environment and OpenPose as technology to detect movements.
 
 ***
 
