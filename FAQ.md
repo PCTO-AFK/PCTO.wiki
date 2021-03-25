@@ -20,5 +20,5 @@ FAQ.
 ### Can you increase the size of the "blade"?
 * At the moment the demo doesn't support a different dimension of the "blade", but in the future we are sure to be able to implement the possibility to modify the dimension of the "blade".
 
-### What is the distance between screen and person, better to play?
+### What is the distance between screen and person if I want to play well?
 * In our opinion the best distance is 1.50 / 2 meters.
